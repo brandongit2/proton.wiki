@@ -9,6 +9,17 @@ process.env.NODE_ENV
 ```
 It is not advised to change `NODE_ENV` variable from inside the program as it may cause unexpected behaviour in other scripts running in the program.
 
+# How To Select a Mode
+There are multiple ways to set the `NODE_ENV` variable.
+## Setting the Environment Variable
+For Linux-based OS:
+```bash
+export NODE_ENV=production
+```
+For Windows:
+```batch
+SET NODE_ENV=production
+```
 # Development Mode
 - Verbose Error Messages
 - Source Maps for JavaScript Files
