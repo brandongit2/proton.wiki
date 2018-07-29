@@ -28,3 +28,5 @@ This mode features:
 - CSS minimizer and optimizer
 - Chunking for JS components
 - Chunk hash in filename to optimize caching
+
+The server is hosted by Express from Node.js on ```localhost:2000```.
