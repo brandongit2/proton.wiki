@@ -11,11 +11,12 @@ npm run prod
 ```
 The settings for this running mode can be found in `webpack.prod.js`
 This mode features:
-- Hot Module Replacement
-- Integrated Server with Live Reloading
-- Inline Source Maps
+- UglifyJS minimizer
+- CSS minimizer and optimizer
+- Chunking for JS components
+- Chunk hash in filename to optimize caching
 
-The server is hosted on ```localhost:2000```.
+The server is hosted by Express from Node.js on ```localhost:2000```.
 
 # Development Mode
 To run in development mode, use the following command:
@@ -24,9 +25,8 @@ npm run dev
 ```
 The settings for this running mode can be found in `webpack.dev.js`
 This mode features:
-- UglifyJS minimizer
-- CSS minimizer and optimizer
-- Chunking for JS components
-- Chunk hash in filename to optimize caching
+- Hot Module Replacement
+- Integrated Server with Live Reloading
+- Inline Source Maps
 
-The server is hosted by Express from Node.js on ```localhost:2000```.
+The server is hosted on ```localhost:2000```.
